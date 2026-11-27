@@ -1,6 +1,6 @@
 <div align="center">
 
-![KALEIDO — Game Development, AI and Security](assets/header.svg)
+![KALEIDO — Game Development, AI , Security](assets/header.svg)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=1800&amp;color=55D6BE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=What+I+can.+What+I+want.+What+I+must.;Building+where+the+three+meet." alt="What I can. What I want. What I must. Building where the three meet." />
 
@@ -8,10 +8,7 @@
 
 ## `01` / About Me
 
-게임을 만들고, 그 안에서 나온 데이터로 문제를 푸는 개발자입니다.  
-직접 만든 게임에서 플레이 영상을 모아 에임봇을 탐지하는 모델을 만들었고, 지금은 게임 보안과 이상행위 탐지 분야에 도전하고 있습니다.
-
-할 수 있는 것, 하고 싶은 것, 해야 하는 것이 겹치는 곳에서 일하려고 합니다. 그래서 게임, AI, 블록체인, 미디어 아트까지 필요한 기술은 그때그때 배워서 끝까지 만들어 왔습니다.
+할 수 있는 것, 하고 싶은 것, 해야 하는 것을 합니다. 
 
 ```yaml
 $ cat focus.yaml
@@ -69,7 +66,8 @@ Fairplay Fairy의 영상 처리와 판정 과정을 다시 만든 후속 작업.
 
 미술대학 전시 작품의 개발 지원. 게임이 아닌 작품에 게임 엔진을 쓴 사례입니다.
 
-- 금융, 날씨, 위치 정보 API를 Unity에 연결해 실시간 데이터가 화면에 반영되도록 구현
+- 금융, 날씨, 위치 정보 API를 Unity에 연결해 실시간 연동
+- 연동된 데이터와 ai를 이용한 미디어 아트 작업
 
 ## `03` / Tech Stack
 
@@ -79,7 +77,7 @@ Fairplay Fairy의 영상 처리와 판정 과정을 다시 만든 후속 작업.
 
 **AI & Data**
 
-![XGBoost](https://img.shields.io/badge/XGBoost-202A33?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-202A33?style=flat-square&logo=scikitlearn&logoColor=55D6BE) ![pandas](https://img.shields.io/badge/pandas-202A33?style=flat-square&logo=pandas&logoColor=55D6BE) ![OpenCV](https://img.shields.io/badge/OpenCV-202A33?style=flat-square&logo=opencv&logoColor=55D6BE) ![llama.cpp](https://img.shields.io/badge/llama.cpp-202A33?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-202A33?style=flat-square&logo=scikitlearn&logoColor=55D6BE) ![pandas](https://img.shields.io/badge/pandas-202A33?style=flat-square&logo=pandas&logoColor=55D6BE) ![OpenCV](https://img.shields.io/badge/OpenCV-202A33?style=flat-square&logo=opencv&logoColor=55D6BE) ![llama.cpp](https://img.shields.io/badge/llama.cpp-202A33?style=flat-square)
 
 **Game & Interactive**
 
