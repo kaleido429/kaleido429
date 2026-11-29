@@ -1,6 +1,6 @@
 <div align="center">
 
-![KALEIDO — Game Development, AI , Security](assets/header.svg)
+![KALEIDO — Software Development, AI and Security](assets/header.svg)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=1800&amp;color=55D6BE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=What+I+can.+What+I+want.+What+I+must.;Building+where+the+three+meet." alt="What I can. What I want. What I must. Building where the three meet." />
 
@@ -8,9 +8,11 @@
 
 ## `01` / About Me
 
-할 수 있는 일, 하고 싶은 일, 해야 하는 일을 합니다. 
-한 분야의 경계에 얽매이지 않고 소프트웨어, 데이터, 인공지능을 활용해 문제를 해결합니다.
-기술 자체보다는 그 기술로 어떤 문제를 해결할 수 있는지를 중요하게 생각합니다
+기술을 활용해 문제를 분석하고, 해결 방법을 직접 구현하는 개발자입니다.
+
+소프트웨어 개발, 데이터 분석, 인공지능을 넘나들며 다양한 문제에 접근해 왔으며, 현재는 게임 보안과 이상행위 탐지에 관심을 두고 있습니다.
+
+할 수 있는 것, 하고 싶은 것, 해야 하는 것이 겹치는 지점에서 새로운 가능성을 탐구합니다.
 
 ```yaml
 $ cat focus.yaml
